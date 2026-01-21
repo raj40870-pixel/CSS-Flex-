@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Flexbox Navbar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            padding: 20px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+        }
+        
+        .navbar {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            display: flex;
+            flex-wrap: wrap;           /* WRAP ITEMS */
+            gap: 1px;                  /* Clean separation */
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .nav-item {
+            flex: 1;                   /* EQUAL SPACE */
+            min-width: 140px;          /* Minimum before wrap */
+            list-style: none;
+            text-align: center;
+        }
+        
+        .nav-link {
+            display: block;
+            padding: 25px 20px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            border: 1px solid #eee;
+        }
+        
+        .nav-link:hover {
+            background: #4facfe;
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .info {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <li class="nav-item"><a href="#" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Profile Card</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Course Card</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Product Card</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Testimonials</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+    </nav>
+    
+    <div class="info">
+        <h2>🔄 Resize browser to see magic!</h2>
+        <p><strong>flex: 1</strong> = Equal width | <strong>flex-wrap: wrap</strong> = Responsive wrapping</p>
+    </div>
+</body>
+</html>

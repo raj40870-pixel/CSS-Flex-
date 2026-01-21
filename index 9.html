@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Cards Row - Flexbox</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .pricing-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;        /* WRAP ON SMALL SCREENS */
+            gap: 20px;
+            justify-content: center;
+        }
+        
+        .pricing-card {
+            width: 200px;           /* EXACT 200px */
+            background: white;
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            flex: 0 0 200px;        /* FIXED WIDTH */
+            transition: transform 0.3s ease;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .plan-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #333;
+            margin: 0 0 10px 0;
+        }
+        
+        .price {
+            font-size: 32px;
+            font-weight: bold;
+            color: #e74c3c;
+            margin: 0 0 15px 0;
+        }
+        
+        .features {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.4;
+            margin: 0 0 20px 0;
+        }
+        
+        .cta-button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="pricing-container">
+        <!-- BASIC PLAN -->
+        <div class="pricing-card">
+            <h3 class="plan-name">Basic</h3>
+            <div class="price">₹499</div>
+            <p class="features">5 projects, HTML templates, email support</p>
+            <button class="cta-button">Choose Basic</button>
+        </div>
+        
+        <!-- PRO PLAN -->
+        <div class="pricing-card">
+            <h3 class="plan-name">Pro</h3>
+            <div class="price">₹999</div>
+            <p class="features">Unlimited projects, CSS Flexbox, priority support</p>
+            <button class="cta-button">Choose Pro</button>
+        </div>
+        
+        <!-- PREMIUM PLAN -->
+        <div class="pricing-card">
+            <h3 class="plan-name">Premium</h3>
+            <div class="price">₹1999</div>
+            <p class="features">Full access, hackathon tools, 24/7 support</p>
+            <button class="cta-button">Choose Premium</button>
+        </div>
+    </div>
+</body>
+</html>
